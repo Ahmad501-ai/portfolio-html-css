@@ -1,0 +1,45 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+.Portfolio {
+
+
+    text-align: center;
+   /* background-color: aqua;*/
+    padding: 25px 15px;
+
+}
+
+h2 {
+    margin-bottom: 10pt;
+    margin-top: 10px;
+    
+}
+p{
+
+    margin-bottom: 30px;
+}
+
+.serves {
+    float: left;
+    width: calc( (100% - 30px ) / 3 );
+    padding: 40px 20px;
+ /*  border: 2px solid red;*/
+   margin-right: 10px;
+}
+
+h3 {
+    margin-bottom: 1px;
+}
+
+.clearfix {
+    clear: both;
+}
+
+img {
+    width: 100%;
+}
